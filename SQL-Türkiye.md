@@ -6,4 +6,6 @@ Veritabanı Sistemlerine ait güncel bilgilere erişebileceğiniz platformumuz d
 **İletişim için:**
 
 www.sqlturkiye.com
+***
+
 yusuf.kahveci@sqlturkiye.com 
