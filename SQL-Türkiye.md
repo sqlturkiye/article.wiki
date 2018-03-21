@@ -14,7 +14,7 @@ SQL Türkiye Platformu içerisinde , Relational DB Sistemlerinden NoSQL Sistemle
 
 ***
 
-Aynı zamanda artık UDEMY üzerinde bir çok eğitim paket halinde yayınlanmaktadır. 
+Aynı zamanda artık **# UDEMY** üzerinde bir çok eğitim paket halinde yayınlanmaktadır. 
 Bunlardan bazıları ,
 
 * [PostgreSQL'e Giriş Eğitimi](https://www.udemy.com/postgresqle-giris-egitimi/)
