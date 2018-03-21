@@ -5,7 +5,7 @@ Veritabanı Sistemlerine ait güncel bilgilere erişebileceğiniz platformumuz d
 
 SQL Türkiye Platformu içerisinde , Relational DB Sistemlerinden NoSQL Sistemlerine kadar bir çok konu ve eğitim bulunmaktadır.
 
-* SQL Server
+* [SQL Server](https://sqlturkiye.com/category/sql-server-2/)
 * PostgreSQL
 * Cassandra
 * MongoDB
