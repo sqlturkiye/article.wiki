@@ -12,10 +12,12 @@ SQL Türkiye Platformu içerisinde , Relational DB Sistemlerinden NoSQL Sistemle
 * CocuhBase
 
 
+***
+
 Aynı zamanda artık UDEMY üzerinde bir çok eğitim paket halinde yayınlanmaktadır. 
 Bunlardan bazıları ,
 
-* PostgreSQL 'e Giriş
+* PostgreSQL 'e Giriş![](https://sqlturkiye.com/postgresql-e-giris-egitimi/)
 
 * Developerlar için SQL Performans
 
