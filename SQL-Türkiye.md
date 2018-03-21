@@ -22,10 +22,3 @@ Bunlardan bazıları ,
 * SQL Server Execution  Plan Operatörleri ve Plan Guide
 
 
-***
-
-**İletişim için:**
-
-www.sqlturkiye.com
-
-yusuf.kahveci@sqlturkiye.com 
