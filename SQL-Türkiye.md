@@ -19,8 +19,8 @@ Bunlardan bazıları ,
 
 * [PostgreSQL'e Giriş Eğitimi](https://www.udemy.com/postgresqle-giris-egitimi/)
 
-* Developerlar için SQL Performans
+* [Developerlar için SQL Performans](https://www.udemy.com/developer-icin-sql-performans-bolum-1/)
 
-* SQL Server Execution  Plan Operatörleri ve Plan Guide
+* [SQL Server Execution  Plan Operatörleri ve Plan Guide](https://www.udemy.com/sql-server-execution-plan-operatorleri-ve-plan-guide/)
 
 
