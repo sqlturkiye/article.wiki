@@ -3,6 +3,25 @@
 Türkiye'nin En Büyük Veri bilimleri Platformudur ve tüm çalışmaları veriyi yönetme, analiz etme vb. aralıktadır.
 Veritabanı Sistemlerine ait güncel bilgilere erişebileceğiniz platformumuz da , Demo lu örneklerden, e-kitap lara, _**SQL TV**_ altında eğitim videolarından akademik makalelere kadar bir çok çeşit yelpazeye sahiptir.
 
+SQL Türkiye Platformu içerisinde , Relational DB Sistemlerinden NoSQL Sistemlerine kadar bir çok konu ve eğitim bulunmaktadır.
+
+* SQL Server
+* PostgreSQL
+* Cassandra
+* MongoDB
+* CocuhBase
+
+
+Aynı zamanda artık UDEMY üzerinde bir çok eğitim paket halinde yayınlanmaktadır. 
+Bunlardan bazıları ,
+
+* PostgreSQL 'e Giriş
+
+* Developerlar için SQL Performans
+
+* SQL Server Execution  Plan Operatörleri ve Plan Guide
+
+
 ***
 
 **İletişim için:**
