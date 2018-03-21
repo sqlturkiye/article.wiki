@@ -3,6 +3,8 @@
 Türkiye'nin En Büyük Veri bilimleri Platformudur ve tüm çalışmaları veriyi yönetme, analiz etme vb. aralıktadır.
 Veritabanı Sistemlerine ait güncel bilgilere erişebileceğiniz platformumuz da , Demo lu örneklerden, e-kitap lara, _**SQL TV**_ altında eğitim videolarından akademik makalelere kadar bir çok çeşit yelpazeye sahiptir.
 
+![Hakkımızda](http://www.sqlturkiye.com/)
+
 SQL Türkiye Platformu içerisinde , Relational DB Sistemlerinden NoSQL Sistemlerine kadar bir çok konu ve eğitim bulunmaktadır.
 
 * [SQL Server](https://sqlturkiye.com/category/sql-server-2/)
